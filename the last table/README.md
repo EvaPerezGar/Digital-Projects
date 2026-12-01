@@ -185,6 +185,4 @@ Los elementos, herramientas y recursos de terceros utilizados mantienen sus prop
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=123B63&height=5" />
 
-**THE LAST TABLE — A NIGHT THAT HAPPENS ONCE.**
-
 </div>
