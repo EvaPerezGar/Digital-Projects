@@ -4,9 +4,9 @@
 
 <br/>
 
-<h1>APLICACIONES Y HERRAMIENTAS DIGITALES</h1>
+<h1>PROYECTOS DIGITALES Y DESARROLLO WEB</h1>
 
-<p>Desarrollo de aplicaciones web, herramientas digitales y soluciones orientadas a mejorar procesos.</p>
+<p>Diseño y desarrollo de proyectos digitales, experiencias de marca y aplicaciones web, combinando creatividad, estrategia y tecnología.</p>
 
 </div>
 
