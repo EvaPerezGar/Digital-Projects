@@ -67,7 +67,7 @@ Web desarrollada con HTML, CSS y JavaScript, con una estructura modular que sepa
 
 [Ver página web →](https://the-last-table.vercel.app/)
 
-[Ver código fuente →](./the-last-table/)
+[Ver código fuente →](./the%20last%20table/)
 
 ---
 
