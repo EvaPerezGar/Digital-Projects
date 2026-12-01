@@ -162,13 +162,22 @@ Líneas de desarrollo previstas para futuras versiones:
 
 **© 2026 THE LAST TABLE. Todos los derechos reservados.**
 
-THE LAST TABLE es un proyecto original. Su concepto de marca, identidad visual, diseño, contenidos, recursos gráficos y desarrollo digital son creaciones originales de su autora y están protegidos por la normativa de propiedad intelectual aplicable.
+THE LAST TABLE es un proyecto de marca original desarrollado en equipo. Su concepto, propuesta de valor, identidad, universo creativo y desarrollo digital son resultado del trabajo conjunto de sus integrantes.
 
-El acceso público al repositorio no implica la concesión de una licencia de uso, reproducción, modificación, distribución o explotación comercial del proyecto.
+**Queda expresamente prohibido, sin autorización previa y por escrito de sus titulares:**
 
-Las herramientas, librerías y servicios de terceros utilizados mantienen sus propias licencias y condiciones de uso.
+- Copiar, reproducir o utilizar el nombre comercial **THE LAST TABLE** o cualquier denominación que pueda generar confusión con la marca.
+- Apropiarse de la idea de marca, su concepto de negocio o su modelo de experiencias gastronómicas exclusivas y efímeras.
+- Imitar o reproducir la identidad visual, el logotipo, los elementos gráficos, la estética y el universo creativo del proyecto.
+- Copiar, adaptar o reutilizar sus textos, contenidos, diseños, materiales de comunicación y recursos originales.
+- Utilizar el proyecto, total o parcialmente, como base para crear, presentar o comercializar una marca o propuesta propia.
+- Redistribuir o explotar comercialmente los materiales y desarrollos originales del proyecto.
 
-**Este proyecto no se publica bajo una licencia de código abierto. Todos los derechos no concedidos expresamente quedan reservados.**
+El acceso público a este repositorio tiene una finalidad exclusivamente demostrativa y no implica la concesión de derechos de uso, reproducción, modificación, distribución o explotación del proyecto.
+
+Los elementos, herramientas y recursos de terceros utilizados mantienen sus propias licencias y condiciones de uso.
+
+**THE LAST TABLE no se publica bajo una licencia de código abierto. Todos los derechos no concedidos expresamente quedan reservados a sus titulares.**
 
 ---
 
