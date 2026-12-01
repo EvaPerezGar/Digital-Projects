@@ -44,7 +44,7 @@ Los datos se cifran en el navegador antes de enviarse a Supabase, utilizando Web
 
 <sub>BRANDING · ESTRATEGIA DE MARCA · DISEÑO WEB · HTML · CSS · JAVASCRIPT · VERCEL</sub>
 
-Creación y desarrollo de THE LAST TABLE, una marca de experiencias gastronómicas exclusivas que transforma espacios extraordinarios en restaurantes efímeros por una sola noche. Cada edición reúne gastronomía, sorpresa y exclusividad en un lugar que permanece en secreto hasta poco antes del evento.
+Creación y desarrollo de "The Last Table", una marca de experiencias gastronómicas exclusivas que transforma espacios extraordinarios en restaurantes efímeros por una sola noche. Cada edición reúne gastronomía, sorpresa y exclusividad en un lugar que permanece en secreto hasta poco antes del evento.
 
 El proyecto abarca desde la conceptualización estratégica de la marca hasta el diseño y desarrollo de su propia plataforma web, construyendo una identidad visual y una experiencia digital coherentes con su posicionamiento.
 
@@ -67,7 +67,7 @@ Web desarrollada con HTML, CSS y JavaScript, con una estructura modular que sepa
 
 [Ver página web →](https://the-last-table.vercel.app/)
 
-[Ver código fuente →](the last table) 
+[Ver código fuente →](./the-last-table/)
 
 ---
 
