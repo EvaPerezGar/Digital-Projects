@@ -12,7 +12,7 @@ Una mesa. Un lugar extraordinario. Una noche irrepetible.
 
 <br/>
 
-<a href="URL_DE_TU_WEB">
+<a href="https://the-last-table.vercel.app/">
 <img src="https://img.shields.io/badge/↗_DESCUBRIR_THE_LAST_TABLE-123B63?style=for-the-badge&labelColor=0B1220" />
 </a>
 
@@ -142,19 +142,7 @@ the-last-table/
 
 Esta organización facilita el mantenimiento de la web y permite gestionar de forma independiente los estilos y las funcionalidades.
 
-## 08. DESPLIEGUE
-
-La plataforma está desplegada mediante **Vercel** y vinculada al repositorio de GitHub para gestionar las actualizaciones del proyecto.
-
-<div align="center">
-
-**ENTORNO DE PRODUCCIÓN**
-
-[Descubrir THE LAST TABLE ↗](URL_DE_TU_WEB)
-
-</div>
-
-## 09. EVOLUCIÓN DEL PROYECTO
+## 08. EVOLUCIÓN DEL PROYECTO
 
 Líneas de desarrollo previstas para futuras versiones:
 
@@ -164,7 +152,7 @@ Líneas de desarrollo previstas para futuras versiones:
 - Ampliación de los recursos digitales asociados a cada experiencia.
 - Desarrollo de nuevas herramientas de comunicación y fidelización.
 
-## 10. PROPIEDAD INTELECTUAL Y DERECHOS DE USO
+## 09. PROPIEDAD INTELECTUAL Y DERECHOS DE USO
 
 <div align="center">
 
