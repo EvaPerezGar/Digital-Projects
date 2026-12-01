@@ -40,8 +40,12 @@ Los datos se cifran en el navegador antes de enviarse a Supabase, utilizando Web
 [Ver código fuente →](tempo)
 
 ---
+### 02. The Last Table - 
 
-### 02. Lumen - Creador de dashboards con IA
+
+---
+
+### 03. Lumen - Creador de dashboards con IA
 
 <div align="center">
 
