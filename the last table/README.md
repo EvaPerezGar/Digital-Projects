@@ -33,7 +33,7 @@ Una mesa. Un lugar extraordinario. Una noche irrepetible.
 
 ## 01. DESCRIPCIÓN
 
-THE LAST TABLE es una marca de experiencias gastronómicas exclusivas que transforma espacios extraordinarios en restaurantes efímeros durante una sola noche.
+**The Last Table** es una marca de experiencias gastronómicas exclusivas que transforma espacios extraordinarios en restaurantes efímeros durante una sola noche.
 
 La propuesta parte de una idea: existen lugares que nunca han sido restaurantes y que pueden convertirse, por unas horas, en escenarios de experiencias gastronómicas irrepetibles. Bibliotecas, galerías, palacios y otros espacios singulares se transforman en el escenario de cada edición.
 
