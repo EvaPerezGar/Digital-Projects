@@ -42,6 +42,32 @@ Los datos se cifran en el navegador antes de enviarse a Supabase, utilizando Web
 ---
 ### 02. The Last Table - 
 
+<sub>BRANDING · ESTRATEGIA DE MARCA · DISEÑO WEB · HTML · CSS · JAVASCRIPT · VERCEL</sub>
+
+Creación y desarrollo de "The Last Table", una marca de experiencias gastronómicas exclusivas que transforma espacios extraordinarios en restaurantes efímeros por una sola noche. Cada edición reúne gastronomía, sorpresa y exclusividad en un lugar que permanece en secreto hasta poco antes del evento.
+
+El proyecto abarca desde la conceptualización estratégica de la marca hasta el diseño y desarrollo de su propia plataforma web, construyendo una identidad visual y una experiencia digital coherentes con su posicionamiento.
+
+**Elementos principales**
+
+- Conceptualización de la marca, propuesta de valor y posicionamiento.
+- Desarrollo de una identidad visual y universo gráfico propio.
+- Diseño de experiencias gastronómicas irrepetibles y ediciones limitadas.
+- Diseño y desarrollo de una web corporativa adaptada a la identidad de marca.
+- Presentación de las ediciones, detalles de la experiencia y sistema de reservas.
+- Diseño de contenidos y recursos visuales para la comunicación digital.
+
+**Características técnicas**
+
+Web desarrollada con HTML, CSS y JavaScript, con una estructura modular que separa el contenido, los estilos y las funcionalidades en distintos archivos. Despliegue mediante Vercel.
+
+**Habilidades**
+
+<img src="https://img.shields.io/badge/Branding-263B53?style=flat" /> <img src="https://img.shields.io/badge/HTML5-263B53?style=flat&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-263B53?style=flat&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-263B53?style=flat&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/UX%2FUI_Design-263B53?style=flat" /> <img src="https://img.shields.io/badge/Vercel-263B53?style=flat&logo=vercel&logoColor=white" />
+
+[Ver página web →](https://the-last-table.vercel.app/)
+
+[Ver código fuente →](./the%20last%20table/)
 
 ---
 
