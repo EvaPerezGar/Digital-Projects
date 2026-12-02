@@ -137,7 +137,9 @@ the-last-table/
 │   ├── script-04.js
 │   └── script-05.js
 │
-└── index.html
+├── The_Last_Table_Concepto_de_Marca.pdf
+├── index.html
+└── README.md
 ```
 
 Esta organización facilita el mantenimiento de la web y permite gestionar de forma independiente los estilos y las funcionalidades.
