@@ -702,175 +702,335 @@ main{max-width:none!important}
 
 
 /* =========================================================
-   TEMPO — MOBILE REBUILD (final override)
-   Mobile navigation is a fixed icon-only bottom bar.
-   Desktop layout remains unchanged above 820px.
+   TEMPO — MOBILE LAYOUT FIX
+   Reglas basadas en la estructura real de index.html y app.js.
+   En escritorio se conserva el diseño original.
    ========================================================= */
+
 @media (max-width: 820px) {
   html, body {
-    width: 100%; min-width: 0; height: 100%; overflow-x: hidden;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
   }
+
   body { min-height: 100dvh; }
+
   .app, .app.sb-closed {
     display: grid !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 100dvh !important;
+    min-height: 0 !important;
+    min-width: 0 !important;
     grid-template-columns: minmax(0, 1fr) !important;
     grid-template-rows: minmax(0, 1fr) !important;
-    width: 100%; height: 100dvh; min-height: 0; overflow: hidden;
+    overflow: hidden !important;
   }
-  /* The app's direct sidebar only: pin it to the bottom, not the top. */
-  .app > aside {
+
+  /* Navegación inferior: el selector apunta SOLO al aside principal. */
+  html body .app > aside {
     position: fixed !important;
     inset: auto 0 0 0 !important;
-    z-index: 1000 !important;
+    z-index: 9999 !important;
     display: grid !important;
     grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
     grid-template-rows: 1fr !important;
     align-items: center !important;
     justify-items: stretch !important;
-    gap: 0 !important;
+    gap: 2px !important;
     width: 100% !important;
-    height: calc(64px + env(safe-area-inset-bottom, 0px)) !important;
-    min-height: calc(64px + env(safe-area-inset-bottom, 0px)) !important;
-    max-height: calc(64px + env(safe-area-inset-bottom, 0px)) !important;
+    height: calc(62px + env(safe-area-inset-bottom, 0px)) !important;
+    min-height: calc(62px + env(safe-area-inset-bottom, 0px)) !important;
+    max-height: calc(62px + env(safe-area-inset-bottom, 0px)) !important;
     margin: 0 !important;
-    padding: 5px 8px calc(5px + env(safe-area-inset-bottom, 0px)) !important;
+    padding: 5px 7px calc(5px + env(safe-area-inset-bottom, 0px)) !important;
     overflow: hidden !important;
     flex-direction: initial !important;
+    background: #1e5f66 !important;
     border: 0 !important;
-    border-top: 1px solid rgba(255,255,255,.16) !important;
-    box-shadow: 0 -5px 22px rgba(17,24,39,.14) !important;
+    border-top: 1px solid rgba(255,255,255,.18) !important;
+    box-shadow: 0 -5px 22px rgba(17,24,39,.16) !important;
+    transform: none !important;
   }
-  .app > aside > .logo,
-  .app > aside > .me,
-  .app > aside > .side-h,
-  .app > aside > .tg,
-  .app > aside > .sb-btn { display: none !important; }
-  .app > aside > .nav {
+
+  html body .app > aside > .logo,
+  html body .app > aside > .me,
+  html body .app > aside > .side-h,
+  html body .app > aside > .tg,
+  html body .app > aside > .sb-btn {
+    display: none !important;
+  }
+
+  html body .app > aside > .nav {
     display: flex !important;
+    position: static !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 7px 2px !important;
     flex: none !important;
     flex-direction: column !important;
     align-items: center !important;
     justify-content: center !important;
-    justify-self: stretch !important;
-    align-self: stretch !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    min-height: 0 !important;
-    height: 100% !important;
-    margin: 0 !important;
-    padding: 5px 2px !important;
     gap: 0 !important;
+    overflow: hidden !important;
     border-radius: 9px !important;
+    color: #d7e7e8 !important;
     text-align: center !important;
     white-space: nowrap !important;
     font-size: 0 !important;
     line-height: 0 !important;
-    overflow: hidden !important;
   }
-  .app > aside > .nav svg {
+
+  html body .app > aside > .nav svg {
     display: block !important;
     width: 23px !important;
     height: 23px !important;
     min-width: 23px !important;
     min-height: 23px !important;
+    stroke: currentColor !important;
     opacity: 1 !important;
   }
-  .app > aside > .nav.on { background: rgba(255,255,255,.19) !important; }
-  .app > aside > .nav .count,
-  .app > aside > .nav span { display: none !important; }
 
-  .app > main#main {
-    grid-column: 1 !important;
-    grid-row: 1 !important;
+  html body .app > aside > .nav .count { display: none !important; }
+  html body .app > aside > .nav.on {
+    color: #fff !important;
+    background: rgba(255,255,255,.19) !important;
+  }
+
+  /* El contenido ocupa el alto disponible y se desplaza por separado. */
+  html body .app > main,
+  html body .app > main#main {
+    display: block !important;
     width: 100% !important;
-    max-width: 100% !important;
+    max-width: none !important;
     min-width: 0 !important;
-    height: 100% !important;
+    height: 100dvh !important;
     min-height: 0 !important;
     margin: 0 !important;
-    padding: 22px 16px calc(84px + env(safe-area-inset-bottom, 0px)) !important;
+    padding: 22px 16px calc(86px + env(safe-area-inset-bottom, 0px)) !important;
     overflow-x: hidden !important;
     overflow-y: auto !important;
     -webkit-overflow-scrolling: touch;
   }
-  #main > * { min-width: 0; max-width: 100%; }
-  #main .page-h { align-items: flex-start; gap: 12px; }
-  #main .page-h h1 { font-size: clamp(22px, 6vw, 29px); line-height: 1.2; }
-  #main .page-h > .btn { flex: 0 0 auto; }
 
-  /* Dashboard */
-  #main .stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  #main .stat { min-width: 0; padding: 13px 12px !important; }
-  #main .stat .v { font-size: 27px; }
-  #main .stat .cap { font-size: 11px; overflow-wrap: anywhere; }
-  #main .home-cols { grid-template-columns: minmax(0, 1fr) !important; gap: 22px; }
-  #main .home-cols > section, #main .home-cols > aside { width: 100%; min-width: 0; }
-  #main .item { gap: 9px; padding: 11px 10px; }
-  #main .item-m { gap: 7px 10px; font-size: 11px; }
-  #main .acts { opacity: 1; }
+  .page-h {
+    align-items: flex-start !important;
+    gap: 12px !important;
+    margin-bottom: 18px !important;
+  }
+  .page-h h1 { font-size: clamp(22px, 6vw, 29px) !important; }
+  .page-h .btn { flex: 0 0 auto; }
 
-  /* Calendar: month fits the viewport; week can scroll horizontally. */
-  #main .toolbar { align-items: flex-start; flex-wrap: wrap; gap: 10px; }
-  #main .tb-l { min-width: 0; flex-wrap: wrap; gap: 5px; }
-  #main .tb-l h2 { font-size: 16px; margin: 0 4px; }
-  #main .seg { max-width: 100%; }
-  #main .seg button { padding: 6px 10px; font-size: 12px; }
-  #main .scroll { width: 100%; max-width: 100%; min-width: 0; overflow-x: auto !important; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
-  #main .scroll:has(> .cal) { overflow-x: hidden !important; }
-  #main .cal { width: 100% !important; min-width: 0 !important; }
-  #main .cal-grid { width: 100% !important; min-width: 0 !important; grid-template-columns: repeat(7, minmax(0, 1fr)) !important; }
-  #main .dh { min-width: 0; padding: 8px 0 !important; text-align: center; font-size: 9px !important; letter-spacing: 0; }
-  #main .cell { min-width: 0 !important; min-height: clamp(58px, 15vw, 82px) !important; padding: 4px 2px !important; gap: 3px; overflow: hidden; }
-  #main .cell .n { justify-content: center; padding: 0; font-size: 11px !important; }
-  #main .cell .n .add { display: none; }
-  #main .ev { min-width: 0; padding: 3px 2px; gap: 0; border-radius: 4px; font-size: 8px; line-height: 1.15; }
-  #main .ev-top { display: block; min-width: 0; }
-  #main .ev-top em, #main .ev-d { display: none !important; }
-  #main .ev .ev-t { display: block; min-width: 0; white-space: normal; overflow: hidden; overflow-wrap: anywhere; word-break: break-word; }
-  #main .more-btn { font-size: 9px; padding: 1px; }
-  #main .week { min-width: 770px !important; }
-  #main .wc { min-width: 108px; }
-  #main .day-view { min-width: 0; }
-  #main .hour-lbl { width: 48px; padding: 7px 5px; font-size: 10px; }
-  #main .day-events { left: 52px; right: 6px; }
+  /* Inicio y productividad */
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    margin-bottom: 20px !important;
+  }
+  .stat {
+    min-width: 0 !important;
+    padding: 14px 12px !important;
+  }
+  .stat:nth-child(3) { border-left: 0 !important; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line) !important; }
+  .stat .v { font-size: clamp(25px, 7vw, 32px) !important; }
+  .stat .cap { font-size: 11px !important; overflow-wrap: anywhere; }
+  .home-cols {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px !important;
+  }
+  .home-cols > section, .home-cols > aside { min-width: 0 !important; }
+  .home-cols > aside { padding: 14px !important; }
+  .general-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .general-table { min-width: 580px; }
 
-  /* Tasks: controls wrap, table scrolls within its own container. */
-  #main .tabs { max-width: 100%; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
-  #main .tabs button { flex: 0 0 auto; padding: 9px 10px; font-size: 12px; }
-  #main .tools { display: flex; flex-direction: column; align-items: stretch; gap: 9px; width: 100%; }
-  #main .search { width: 100%; min-width: 0; }
-  #main .chips { width: 100%; }
-  #main .chips button { font-size: 11px; padding: 0 9px; }
-  #main .view-grp { width: 100%; margin-left: 0 !important; justify-content: space-between; }
-  #main .view-grp select { flex: 1; min-width: 0; max-width: 58%; }
-  #main #tbl { width: 100%; min-width: 0; }
-  #main .table { width: 100%; max-width: 100%; overflow-x: auto !important; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
-  #main .table table { min-width: 700px; }
-  #main .board { grid-template-columns: minmax(0, 1fr) !important; gap: 10px; }
-  #main .bcol { min-width: 0; min-height: 0; }
+  /* Calendario mensual: siete columnas reales, sin el min-width desktop de .cal. */
+  .toolbar {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+  .tb-l {
+    width: 100% !important;
+    min-width: 0 !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+  .tb-l h2 {
+    flex: 1 1 100% !important;
+    margin: 4px 0 0 !important;
+    font-size: 17px !important;
+    order: 2;
+  }
+  .toolbar > .seg {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  .toolbar > .seg button { padding: 8px 5px !important; }
+  .scroll {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    border-radius: 9px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  .cal { min-width: 0 !important; width: 100% !important; }
+  .cal-grid {
+    width: 100% !important;
+    min-width: 0 !important;
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+  }
+  .dh {
+    min-width: 0 !important;
+    padding: 7px 0 !important;
+    text-align: center !important;
+    font-size: 10px !important;
+    letter-spacing: 0 !important;
+  }
+  .cell {
+    min-width: 0 !important;
+    min-height: clamp(58px, 16vw, 82px) !important;
+    padding: 4px 2px !important;
+    gap: 2px !important;
+    overflow: hidden !important;
+  }
+  .cell .n { font-size: 11px !important; padding: 0 !important; }
+  .cell .n .add { width: 17px; height: 17px; padding: 0; }
+  .ev {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 3px 4px !important;
+    border-radius: 4px !important;
+    overflow: hidden !important;
+  }
+  .ev-top { display: block !important; min-width: 0 !important; }
+  .ev-top em { display: none !important; }
+  .ev-t {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical !important;
+    -webkit-line-clamp: 2 !important;
+    overflow: hidden !important;
+    overflow-wrap: anywhere !important;
+    font-size: 9px !important;
+    line-height: 1.15 !important;
+  }
+  .ev-d { display: none !important; }
+  .more-btn { font-size: 9px !important; padding: 1px !important; }
 
-  /* Productivity and focus */
-  #main .wchart { width: 100%; min-width: 0; gap: 5px; padding: 14px 7px 10px; overflow: hidden; }
-  #main .wcol2 { min-width: 0; }
-  #main .wcol2 span { font-size: 9px; white-space: normal; text-align: center; }
-  #main .wcol2 b { font-size: 11px; }
-  #main .wtrack { height: 115px; }
-  #main .focus-box { width: 100% !important; max-width: 100% !important; }
+  /* Semana: conserva legibilidad con desplazamiento horizontal dentro del calendario. */
+  .scroll:has(> .week) { overflow-x: auto !important; }
+  .week { min-width: 700px !important; }
+  .wc { min-width: 100px !important; }
+  .day-view { width: 100% !important; min-width: 0 !important; }
+  .day-untimed { align-items: flex-start !important; }
 
-  /* Modals and forms */
-  .ov { padding: 10px !important; align-items: center !important; }
-  .ov.open { padding-top: 10px !important; }
-  .modal, .sa-box { width: 100% !important; max-width: 100% !important; max-height: calc(100dvh - 20px - env(safe-area-inset-bottom, 0px)) !important; overflow: auto !important; }
-  .modal .m-body { min-width: 0; }
-  .modal .g2, .modal .g3 { grid-template-columns: minmax(0, 1fr) !important; }
-  .modal .field-row { align-items: flex-start; flex-wrap: wrap; gap: 8px; }
-  .modal input, .modal select, .modal textarea { width: 100%; min-width: 0; }
+  /* Tareas: filtros en filas y tabla desplazable, sin ensanchar toda la página. */
+  .tabs {
+    display: flex !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    white-space: nowrap !important;
+    gap: 3px !important;
+    padding: 3px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tabs button { flex: 0 0 auto !important; padding: 8px 10px !important; font-size: 12px !important; }
+  .tools {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 12px !important;
+    gap: 10px !important;
+  }
+  .tools > *, .tools .search, .tools .chips, .tools .view-grp {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+  }
+  .tools .chips { display: flex !important; flex-wrap: wrap !important; }
+  .tools .view-grp { display: flex !important; flex-wrap: wrap !important; }
+  .tools .view-grp .seg { flex: 1 1 auto; }
+  .tools select { width: 100% !important; }
+  #tbl { width: 100% !important; min-width: 0 !important; }
+  .table {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+  .table table { min-width: 720px !important; }
+  .board { grid-template-columns: minmax(0, 1fr) !important; }
+  .bcol { min-height: 0 !important; }
+
+  /* Gráficos y resumen de productividad */
+  .wchart {
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 5px !important;
+    padding: 14px 8px 10px !important;
+    overflow: hidden !important;
+  }
+  .wcol2 { min-width: 0 !important; }
+  .wcol2 span { font-size: 9px !important; white-space: nowrap !important; }
+  .wcol2 b { font-size: 11px !important; }
+  .wtrack { height: 115px !important; }
+  .trows .trow {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    gap: 6px 12px !important;
+    padding: 12px !important;
+  }
+  .trows .trow > span:last-child {
+    grid-column: 1 / -1 !important;
+    padding-left: 18px;
+  }
+
+  /* Modales y formularios */
+  .ov.open {
+    align-items: start !important;
+    padding: max(12px, env(safe-area-inset-top, 0px)) 10px calc(12px + env(safe-area-inset-bottom, 0px)) !important;
+    overflow-y: auto !important;
+  }
+  .modal, .focus-box {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: calc(100dvh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
+    padding: 18px 16px !important;
+    overflow-y: auto !important;
+  }
+  .fc-head { padding: 16px !important; }
+  .fc-body { padding: 16px !important; }
+  .focus-actions { flex-wrap: wrap !important; }
+  .focus-actions .btn { flex: 1 1 100px !important; min-width: 0 !important; }
+  .ring { width: min(210px, 60vw) !important; height: min(210px, 60vw) !important; }
+  .ring-txt b { font-size: clamp(34px, 10vw, 44px) !important; }
+  input, select, textarea { max-width: 100% !important; }
 }
-@media (max-width: 420px) {
-  .app > main#main { padding-left: 12px !important; padding-right: 12px !important; }
-  #main .stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  #main .stat { padding: 11px 9px !important; }
-  #main .stat .v { font-size: 24px; }
-  #main .page-h > .btn { height: 34px; padding: 0 10px; font-size: 12px; }
-  #main .cell { min-height: 56px !important; }
+
+@media (max-width: 520px) {
+  html body .app > main { padding-left: 12px !important; padding-right: 12px !important; }
+  .page-h .btn { min-height: 38px; padding: 8px 10px; font-size: 12px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .stat { padding: 12px 10px !important; }
+  .stat .sh { gap: 5px !important; }
+  .stat .sico { width: 24px; height: 24px; }
+  .stat .l { font-size: 11px !important; }
+  .stat .cap { font-size: 10px !important; }
+  .cal-grid .cell { min-height: 60px !important; }
+}
+
+@media (max-width: 380px) {
+  html body .app > main { padding-left: 9px !important; padding-right: 9px !important; }
+  .cell { min-height: 54px !important; }
+  .dh { font-size: 9px !important; }
+  .ev-t { font-size: 8px !important; }
 }
