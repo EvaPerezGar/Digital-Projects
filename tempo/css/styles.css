@@ -600,437 +600,275 @@ main{max-width:none!important}
 .fd-actions{display:flex;flex-direction:column;gap:10px}
 .fd-btn{width:100%;justify-content:center;height:44px;font-size:14px}
 
-
 /* =========================================================
-   TEMPO — RESPONSIVE MOBILE LAYOUT
-   Overrides visual layout only; no application logic changed.
+   TEMPO — RESPONSIVE MÓVIL (versión limpia)
+   Un único bloque que sustituye a los antiguos bloques móviles.
+   Escritorio (>820px) no se toca.
    ========================================================= */
 @media (max-width: 820px) {
-  html, body { width:100%; min-width:0; overflow-x:hidden; }
-  body { font-size:14px; }
-  .app, .app.sb-closed { display:grid; grid-template-columns:minmax(0,1fr)!important; width:100%; min-width:0; height:100dvh; }
-  .app > aside {
-    position:fixed; z-index:60; left:0; right:0; bottom:0; top:auto;
-    width:100%; height:auto; min-height:calc(62px + env(safe-area-inset-bottom,0px));
-    padding:7px 5px calc(7px + env(safe-area-inset-bottom,0px))!important;
-    margin:0; display:grid!important;
-    grid-template-columns:repeat(5,minmax(0,1fr)); grid-auto-flow:row;
-    align-items:center; justify-items:stretch; gap:2px;
-    overflow:visible; border-top:1px solid rgba(255,255,255,.18);
-    box-shadow:0 -5px 18px rgba(17,24,39,.10);
-  }
-  .app > aside .logo, .app > aside .me, .app > aside .side-h,
-  .app > aside .tg, .app > aside .sb-btn { display:none!important; }
-  .app > aside .nav {
-    width:100%; min-width:0; min-height:48px; padding:5px 2px;
-    display:flex; flex-direction:column; justify-content:center; align-items:center;
-    gap:3px; border-radius:9px; text-align:center; white-space:normal;
-    font-size:10px; line-height:1.15; overflow:hidden;
-  }
-  .app > aside .nav svg { width:19px; height:19px; }
-  .app > aside .nav .count { display:none!important; }
-  .app > aside .nav span { display:block; max-width:100%; overflow:hidden; text-overflow:ellipsis; }
-  .app > main, main {
-    width:100%; min-width:0; max-width:100%; margin:0;
-    padding:22px 16px calc(100px + env(safe-area-inset-bottom,0px))!important;
-    overflow-x:hidden;
-  }
-  main > * { min-width:0; max-width:100%; }
-  .page-head, .page-title, .head-row { flex-wrap:wrap; gap:12px; }
-  .page-head h1, main h1 { font-size:clamp(24px,6vw,32px); line-height:1.2; }
-  .stats { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
-  .stat { min-width:0; padding:16px!important; }
-  .stat p, .stat span { overflow-wrap:anywhere; }
-  .g2, .home-cols, .two-col { grid-template-columns:minmax(0,1fr)!important; }
-  .board { grid-template-columns:minmax(0,1fr)!important; }
-  .filters, .task-filters, .toolbar, .filter-row {
-    flex-wrap:wrap!important; gap:8px!important; min-width:0; max-width:100%;
-  }
-  input, select, textarea { max-width:100%; min-width:0; }
-  .modal { width:min(100%,560px)!important; max-width:100%!important; max-height:calc(100dvh - 28px - env(safe-area-inset-bottom,0px))!important; overflow:auto!important; }
-  .focus-box { width:100%!important; max-width:100%!important; }
-  .fc-head { padding:16px!important; }
-  .fc-body { padding:16px!important; }
-  .focus-actions { flex-wrap:wrap!important; }
-  .focus-actions .btn { flex:1 1 auto; min-width:0!important; }
-  .ring { width:min(220px,62vw)!important; height:min(220px,62vw)!important; }
-  .ring-txt b { font-size:clamp(34px,10vw,46px)!important; }
-  .wchart { gap:5px!important; padding:14px 8px 10px!important; overflow:hidden; }
-  .wcol2 span { font-size:10px!important; white-space:nowrap; }
-  .wcol2 b { font-size:11px!important; }
-  .wtrack { height:120px!important; }
-  .table-wrap, .table-scroll, .tbl-wrap { max-width:100%; overflow-x:auto!important; -webkit-overflow-scrolling:touch; }
-  table { max-width:100%; }
-  .general-table { min-width:560px; }
-  .cal-grid { grid-template-columns:repeat(7,minmax(0,1fr))!important; min-width:0!important; width:100%; }
-  .dh { padding:7px 1px!important; text-align:center; font-size:10px!important; }
-  .cell { min-width:0!important; min-height:76px!important; padding:4px 2px!important; overflow:hidden; }
-  .cell .n { font-size:11px!important; }
-  .cell .event, .cell .cal-event, .cell .task-chip {
-    min-width:0!important; max-width:100%; padding:5px 4px!important;
-    font-size:9px!important; line-height:1.2!important; overflow:hidden;
-    overflow-wrap:anywhere; word-break:break-word;
-  }
-  .cell .event *, .cell .cal-event *, .cell .task-chip * {
-    max-width:100%; overflow:hidden; text-overflow:ellipsis;
-  }
-  .calendar-toolbar, .cal-toolbar { flex-wrap:wrap!important; gap:8px!important; }
-  .calendar-toolbar h2, .cal-toolbar h2 { font-size:20px!important; }
-}
-@media (max-width:520px) {
-  .stats { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
-  .stat { padding:13px 12px!important; }
-  .stat strong, .stat b { font-size:30px!important; }
-  .stat .label, .stat p { font-size:12px!important; }
-  .cal-grid { grid-template-columns:repeat(7,minmax(0,1fr))!important; }
-  .cell { min-height:66px!important; }
-  .cell .event, .cell .cal-event, .cell .task-chip { font-size:8px!important; }
-  .focus-box .focus-time, .focus-time { font-size:clamp(42px,12vw,56px)!important; }
-  .fc-head { gap:8px!important; }
-  .fc-t { font-size:16px!important; }
-  .fc-body { padding:14px 12px 18px!important; }
-  .fc-body .f, .fc-body label { max-width:100%; }
-  .fc-body input, .fc-body select { width:100%; }
-}
-@media (max-width:380px) {
-  main, .app > main { padding-left:12px!important; padding-right:12px!important; }
-  .stats { grid-template-columns:minmax(0,1fr)!important; }
-  .stat:nth-child(n) { border-left:0!important; border-right:0!important; border-top:1px solid var(--line); }
-  .stat:first-child { border-top:0; }
-  .cal-grid .cell { min-height:58px!important; }
-}
+  html, body { height: 100%; overflow: hidden; }
+  body { font-size: 14px; -webkit-text-size-adjust: 100%; }
 
-
-/* =========================================================
-   TEMPO — MOBILE LAYOUT FIX
-   Reglas basadas en la estructura real de index.html y app.js.
-   En escritorio se conserva el diseño original.
-   ========================================================= */
-
-@media (max-width: 820px) {
-  html, body {
+  /* Layout: una columna, contenido a pantalla completa */
+  .app, .app.sb-closed {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: minmax(0, 1fr);
     width: 100%;
+    height: 100dvh;
     min-width: 0;
-    height: 100%;
     overflow: hidden;
   }
 
-  body { min-height: 100dvh; }
+  /* El botón de barra lateral no aplica en móvil */
+  .sb-btn, .sb-btn.floating, .sb-btn.in-aside { display: none !important; }
 
-  .app, .app.sb-closed {
-    display: grid !important;
-    position: relative !important;
-    width: 100% !important;
-    height: 100dvh !important;
-    min-height: 0 !important;
-    min-width: 0 !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-rows: minmax(0, 1fr) !important;
-    overflow: hidden !important;
-  }
-
-  /* Navegación inferior: el selector apunta SOLO al aside principal. */
-  html body .app > aside {
-    position: fixed !important;
-    inset: auto 0 0 0 !important;
-    z-index: 9999 !important;
-    display: grid !important;
-    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-    grid-template-rows: 1fr !important;
-    align-items: center !important;
-    justify-items: stretch !important;
-    gap: 2px !important;
-    width: 100% !important;
-    height: calc(62px + env(safe-area-inset-bottom, 0px)) !important;
-    min-height: calc(62px + env(safe-area-inset-bottom, 0px)) !important;
-    max-height: calc(62px + env(safe-area-inset-bottom, 0px)) !important;
-    margin: 0 !important;
-    padding: 5px 7px calc(5px + env(safe-area-inset-bottom, 0px)) !important;
-    overflow: hidden !important;
-    flex-direction: initial !important;
-    background: #1e5f66 !important;
-    border: 0 !important;
-    border-top: 1px solid rgba(255,255,255,.18) !important;
-    box-shadow: 0 -5px 22px rgba(17,24,39,.16) !important;
+  /* Menú inferior fijo con 5 pestañas */
+  .app > aside, .app.sb-closed > aside {
+    position: fixed;
+    left: 0; right: 0; bottom: 0; top: auto;
+    z-index: 50;
+    width: 100%;
+    height: auto;
     transform: none !important;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2px;
+    margin: 0;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+    overflow: visible;
+    background: var(--petrol);
+    border-top: 1px solid rgba(255, 255, 255, .18);
+    box-shadow: 0 -6px 20px rgba(17, 24, 39, .15);
   }
+  .app > aside > .logo,
+  .app > aside > .me,
+  .app > aside > .side-h,
+  .app > aside > .tg { display: none !important; }
 
-  html body .app > aside > .logo,
-  html body .app > aside > .me,
-  html body .app > aside > .side-h,
-  html body .app > aside > .tg,
-  html body .app > aside > .sb-btn {
-    display: none !important;
+  .app > aside > .nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 100%;
+    min-width: 0;
+    min-height: 54px;
+    padding: 6px 2px;
+    margin: 0;
+    border-radius: 10px;
+    font-size: 10px;
+    line-height: 1.1;
+    color: #d7e7e8;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
   }
+  .app > aside > .nav svg { width: 20px; height: 20px; min-width: 20px; opacity: 1; }
+  .app > aside > .nav .count { display: none; }
+  .app > aside > .nav:hover { background: rgba(255, 255, 255, .08); }
+  .app > aside > .nav.on { background: rgba(255, 255, 255, .18); color: #fff; }
 
-  html body .app > aside > .nav {
-    display: flex !important;
-    position: static !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    min-height: 48px !important;
-    height: 100% !important;
-    margin: 0 !important;
-    padding: 7px 2px !important;
-    flex: none !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 0 !important;
-    overflow: hidden !important;
-    border-radius: 9px !important;
-    color: #d7e7e8 !important;
-    text-align: center !important;
-    white-space: nowrap !important;
-    font-size: 0 !important;
-    line-height: 0 !important;
-  }
-
-  html body .app > aside > .nav svg {
-    display: block !important;
-    width: 23px !important;
-    height: 23px !important;
-    min-width: 23px !important;
-    min-height: 23px !important;
-    stroke: currentColor !important;
-    opacity: 1 !important;
-  }
-
-  html body .app > aside > .nav .count { display: none !important; }
-  html body .app > aside > .nav.on {
-    color: #fff !important;
-    background: rgba(255,255,255,.19) !important;
-  }
-
-  /* El contenido ocupa el alto disponible y se desplaza por separado. */
-  html body .app > main,
-  html body .app > main#main {
-    display: block !important;
-    width: 100% !important;
+  /* Contenido: única zona con scroll, con hueco para el menú inferior */
+  .app > main, .app.sb-closed > main, main#main {
+    display: block;
+    width: 100%;
+    min-width: 0;
     max-width: none !important;
-    min-width: 0 !important;
-    height: 100dvh !important;
-    min-height: 0 !important;
-    margin: 0 !important;
-    padding: 22px 16px calc(86px + env(safe-area-inset-bottom, 0px)) !important;
-    overflow-x: hidden !important;
-    overflow-y: auto !important;
+    height: 100dvh;
+    min-height: 0;
+    margin: 0;
+    padding: 18px 14px calc(88px + env(safe-area-inset-bottom, 0px));
+    overflow-x: hidden;
+    overflow-y: auto;
     -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
   }
+  .app.sb-closed main { padding-left: 14px; }
 
+  /* Cabeceras */
   .page-h {
-    align-items: flex-start !important;
-    gap: 12px !important;
-    margin-bottom: 18px !important;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
   }
-  .page-h h1 { font-size: clamp(22px, 6vw, 29px) !important; }
+  .page-h h1 { font-size: 22px; line-height: 1.2; }
+  .page-h .sub { font-size: 13px; }
   .page-h .btn { flex: 0 0 auto; }
+  .page-h.band { margin: -18px -14px 18px; padding: 18px 14px 16px; }
 
-  /* Inicio y productividad */
-  .stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    margin-bottom: 20px !important;
-  }
-  .stat {
-    min-width: 0 !important;
-    padding: 14px 12px !important;
-  }
-  .stat:nth-child(3) { border-left: 0 !important; }
-  .stat:nth-child(n+3) { border-top: 1px solid var(--line) !important; }
-  .stat .v { font-size: clamp(25px, 7vw, 32px) !important; }
-  .stat .cap { font-size: 11px !important; overflow-wrap: anywhere; }
-  .home-cols {
-    grid-template-columns: minmax(0, 1fr) !important;
-    gap: 20px !important;
-  }
-  .home-cols > section, .home-cols > aside { min-width: 0 !important; }
-  .home-cols > aside { padding: 14px !important; }
-  .general-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-  .general-table { min-width: 580px; }
+  /* Áreas táctiles cómodas */
+  .btn { height: 40px; }
+  .ibtn { width: 36px; height: 36px; }
+  .iconbox { width: 36px; height: 36px; }
+  .chk { width: 22px; height: 22px; }
+  .seg button { padding: 7px 10px; }
+  input, select, textarea { font-size: 16px; max-width: 100%; }
 
-  /* Calendario mensual: siete columnas reales, sin el min-width desktop de .cal. */
-  .toolbar {
-    align-items: flex-start !important;
-    flex-direction: column !important;
-    gap: 10px !important;
-  }
-  .tb-l {
-    width: 100% !important;
-    min-width: 0 !important;
-    flex-wrap: wrap !important;
-    gap: 6px !important;
-  }
-  .tb-l h2 {
-    flex: 1 1 100% !important;
-    margin: 4px 0 0 !important;
-    font-size: 17px !important;
-    order: 2;
-  }
-  .toolbar > .seg {
-    width: 100% !important;
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  }
-  .toolbar > .seg button { padding: 8px 5px !important; }
-  .scroll {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: auto !important;
-    overflow-y: hidden !important;
-    border-radius: 9px !important;
-    -webkit-overflow-scrolling: touch;
-  }
-  .cal { min-width: 0 !important; width: 100% !important; }
-  .cal-grid {
-    width: 100% !important;
-    min-width: 0 !important;
-    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
-  }
-  .dh {
-    min-width: 0 !important;
-    padding: 7px 0 !important;
-    text-align: center !important;
-    font-size: 10px !important;
-    letter-spacing: 0 !important;
-  }
-  .cell {
-    min-width: 0 !important;
-    min-height: clamp(58px, 16vw, 82px) !important;
-    padding: 4px 2px !important;
-    gap: 2px !important;
-    overflow: hidden !important;
-  }
-  .cell .n { font-size: 11px !important; padding: 0 !important; }
-  .cell .n .add { width: 17px; height: 17px; padding: 0; }
-  .ev {
-    min-width: 0 !important;
-    max-width: 100% !important;
-    padding: 3px 4px !important;
-    border-radius: 4px !important;
-    overflow: hidden !important;
-  }
-  .ev-top { display: block !important; min-width: 0 !important; }
-  .ev-top em { display: none !important; }
-  .ev-t {
-    display: -webkit-box !important;
-    -webkit-box-orient: vertical !important;
-    -webkit-line-clamp: 2 !important;
-    overflow: hidden !important;
-    overflow-wrap: anywhere !important;
-    font-size: 9px !important;
-    line-height: 1.15 !important;
-  }
-  .ev-d { display: none !important; }
-  .more-btn { font-size: 9px !important; padding: 1px !important; }
+  /* Estadísticas: 2 columnas */
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 18px; }
+  .stat { min-width: 0; padding: 14px 12px; }
+  .stat:nth-child(odd) { border-left: 0; }
+  .stat:nth-child(even) { border-left: 1px solid var(--line); }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .stat .v { font-size: 26px; }
+  .stat .cap { font-size: 11px; overflow-wrap: anywhere; }
 
-  /* Semana: conserva legibilidad con desplazamiento horizontal dentro del calendario. */
-  .scroll:has(> .week) { overflow-x: auto !important; }
-  .week { min-width: 700px !important; }
-  .wc { min-width: 100px !important; }
-  .day-view { width: 100% !important; min-width: 0 !important; }
-  .day-untimed { align-items: flex-start !important; }
+  /* Inicio: una sola columna */
+  .home-cols { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .home-cols > section, .home-cols > aside { min-width: 0; }
+  .home-cols aside { padding: 14px; }
 
-  /* Tareas: filtros en filas y tabla desplazable, sin ensanchar toda la página. */
+  /* Listas */
+  .item { padding: 12px; gap: 10px; }
+  .item-m { gap: 6px 10px; }
+  .item-t { overflow-wrap: anywhere; }
+  .acts { opacity: 1; }
+
+  /* Pestañas y filtros: desplazamiento horizontal en vez de apilar */
   .tabs {
-    display: flex !important;
-    width: 100% !important;
-    overflow-x: auto !important;
-    flex-wrap: nowrap !important;
-    white-space: nowrap !important;
-    gap: 3px !important;
-    padding: 3px !important;
-    -webkit-overflow-scrolling: touch;
+    display: inline-flex;
+    max-width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
   }
-  .tabs button { flex: 0 0 auto !important; padding: 8px 10px !important; font-size: 12px !important; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs button { flex: 0 0 auto; white-space: nowrap; padding: 8px 11px; font-size: 13px; }
+
   .tools {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    padding: 12px !important;
-    gap: 10px !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 14px;
   }
-  .tools > *, .tools .search, .tools .chips, .tools .view-grp {
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    margin-left: 0 !important;
-  }
-  .tools .chips { display: flex !important; flex-wrap: wrap !important; }
-  .tools .view-grp { display: flex !important; flex-wrap: wrap !important; }
-  .tools .view-grp .seg { flex: 1 1 auto; }
-  .tools select { width: 100% !important; }
-  #tbl { width: 100% !important; min-width: 0 !important; }
-  .table {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: auto !important;
-    -webkit-overflow-scrolling: touch;
-  }
-  .table table { min-width: 720px !important; }
-  .board { grid-template-columns: minmax(0, 1fr) !important; }
-  .bcol { min-height: 0 !important; }
+  .tools > * { min-width: 0; max-width: 100%; }
+  .search { min-width: 0; width: 100%; }
+  .search input { height: 44px; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+  .chips button { flex: 0 0 auto; }
+  .tools select { width: 100%; height: 44px; }
 
-  /* Gráficos y resumen de productividad */
-  .wchart {
-    width: 100% !important;
-    min-width: 0 !important;
-    gap: 5px !important;
-    padding: 14px 8px 10px !important;
-    overflow: hidden !important;
-  }
-  .wcol2 { min-width: 0 !important; }
-  .wcol2 span { font-size: 9px !important; white-space: nowrap !important; }
-  .wcol2 b { font-size: 11px !important; }
-  .wtrack { height: 115px !important; }
-  .trows .trow {
-    grid-template-columns: minmax(0, 1fr) auto !important;
-    gap: 6px 12px !important;
-    padding: 12px !important;
-  }
-  .trows .trow > span:last-child {
-    grid-column: 1 / -1 !important;
-    padding-left: 18px;
-  }
+  /* Calendario: barra de navegación */
+  .toolbar { flex-direction: column; align-items: stretch; gap: 10px; }
+  .tb-l { justify-content: space-between; width: 100%; }
+  .tb-l h2 { flex: 1; margin: 0 4px; font-size: 16px; text-align: center; }
+  .toolbar > .seg { display: flex; width: 100%; }
+  .toolbar > .seg button { flex: 1; text-align: center; }
 
-  /* Modales y formularios */
-  .ov.open {
-    align-items: start !important;
-    padding: max(12px, env(safe-area-inset-top, 0px)) 10px calc(12px + env(safe-area-inset-bottom, 0px)) !important;
-    overflow-y: auto !important;
+  /* Calendario mensual: 7 columnas que caben */
+  .scroll { overflow-x: hidden; border-radius: 10px; }
+  .scroll:has(> .week) { overflow-x: auto; }
+  .cal { min-width: 0; width: 100%; }
+  .cal-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .dh { padding: 7px 0; font-size: 10px; text-align: center; letter-spacing: 0; }
+  .cell {
+    min-width: 0;
+    min-height: 62px;
+    padding: 4px 2px;
+    gap: 3px;
+    overflow: hidden;
   }
-  .modal, .focus-box {
-    width: 100% !important;
-    max-width: 100% !important;
-    max-height: calc(100dvh - 24px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)) !important;
-    padding: 18px 16px !important;
-    overflow-y: auto !important;
+  .cell .n { font-size: 12px; padding: 0 1px; justify-content: space-between; }
+  .cell .n .add { opacity: 1; font-size: 14px; padding: 0 3px; }
+  .cell .n b { min-width: 22px; height: 22px; }
+  /* En el mes cada evento es una barrita de color; el detalle se ve al tocarlo */
+  .cell .ev {
+    display: block !important;
+    height: 6px !important;
+    min-height: 6px;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 3px !important;
+    box-shadow: none !important;
+    overflow: hidden;
+    color: transparent;
   }
-  .fc-head { padding: 16px !important; }
-  .fc-body { padding: 16px !important; }
-  .focus-actions { flex-wrap: wrap !important; }
-  .focus-actions .btn { flex: 1 1 100px !important; min-width: 0 !important; }
-  .ring { width: min(210px, 60vw) !important; height: min(210px, 60vw) !important; }
-  .ring-txt b { font-size: clamp(34px, 10vw, 44px) !important; }
-  input, select, textarea { max-width: 100% !important; }
-}
+  .cell .ev > * { display: none !important; }
+  .cell .more-btn { font-size: 9px; padding: 0; text-align: center; }
 
-@media (max-width: 520px) {
-  html body .app > main { padding-left: 12px !important; padding-right: 12px !important; }
-  .page-h .btn { min-height: 38px; padding: 8px 10px; font-size: 12px; }
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  .stat { padding: 12px 10px !important; }
-  .stat .sh { gap: 5px !important; }
-  .stat .sico { width: 24px; height: 24px; }
-  .stat .l { font-size: 11px !important; }
-  .stat .cap { font-size: 10px !important; }
-  .cal-grid .cell { min-height: 60px !important; }
+  /* Semana: se desplaza horizontalmente dentro de su contenedor */
+  .week { min-width: 640px; }
+  .wc { min-width: 90px; }
+
+  /* Vista de día */
+  .hour-lbl { width: 56px; font-size: 11px; padding: 8px 6px; }
+  .day-grid .day-events { left: 64px; }
+  .day-grid .now-line, .now-line { left: 56px; }
+  .hour-body { padding: 6px 8px; }
+
+  /* Tablas: desplazamiento horizontal dentro de su tarjeta */
+  .table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .table table { min-width: 640px; }
+  .general-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .general-table { min-width: 560px; }
+
+  /* Tablero de tareas: columnas apiladas */
+  .board { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .bcol { min-height: 0; }
+
+  /* Productividad */
+  .wchart { gap: 6px; padding: 14px 8px 10px; overflow: hidden; }
+  .wcol2 span { font-size: 10px; white-space: nowrap; }
+  .wcol2 b { font-size: 11px; }
+  .wtrack { height: 120px; }
+  .trows .trow { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; padding: 12px; }
+  .trows .trow > span:last-child { grid-column: 1 / -1; padding-left: 18px; }
+
+  /* Modales: hoja que sube desde abajo */
+  .ov { padding: 0; }
+  .ov.open { display: grid; align-items: end; padding: 0; }
+  .modal, .focus-box, .sa-box {
+    width: 100%;
+    max-width: 100%;
+    max-height: 92dvh;
+    border-radius: 16px 16px 0 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    box-shadow: 0 -12px 40px -12px rgba(17, 24, 39, .3);
+    overflow: hidden;
+  }
+  .m-head { padding: 18px 16px 14px; }
+  .m-body { padding: 4px 16px; }
+  .m-foot {
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    flex-wrap: wrap;
+  }
+  .m-foot .l { flex-wrap: wrap; }
+  .m-sec { padding: 14px 0; }
+  .g2, .g3 { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .field-row { flex-direction: column; align-items: stretch; gap: 8px; }
+  .field-row > span { width: auto; }
+  .field-row .cat-row, .field-row .cat-draft { margin-left: 0; flex-basis: auto; }
+  .opts { flex-wrap: wrap; }
+  .sa-actions { justify-content: stretch; }
+  .sa-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .mf { flex-wrap: wrap; gap: 10px; }
+  .focus-box { padding: 0; }
+  .fc-head { padding: 16px; }
+  .fc-body { padding: 16px; }
+  .focus-time { font-size: clamp(48px, 16vw, 64px); }
+  .focus-actions { flex-wrap: wrap; }
+  .focus-actions .btn { flex: 1 1 100px; min-width: 0; justify-content: center; }
+  .ring { width: min(210px, 60vw); height: min(210px, 60vw); }
+
+  /* Pantalla de acceso */
+  .lg-screen { padding: 16px; }
+  .lg-card { padding: 28px 22px 22px; }
 }
 
 @media (max-width: 380px) {
-  html body .app > main { padding-left: 9px !important; padding-right: 9px !important; }
-  .cell { min-height: 54px !important; }
-  .dh { font-size: 9px !important; }
-  .ev-t { font-size: 8px !important; }
+  .app > aside > .nav { font-size: 9px; }
+  .app > aside > .nav svg { width: 18px; height: 18px; min-width: 18px; }
+  .app > main, main#main { padding-left: 10px; padding-right: 10px; }
+  .page-h.band { margin-left: -10px; margin-right: -10px; padding-left: 10px; padding-right: 10px; }
+  .stat .v { font-size: 22px; }
+  .cell { min-height: 54px; }
+  .dh { font-size: 9px; }
 }
