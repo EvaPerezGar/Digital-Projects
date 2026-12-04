@@ -629,7 +629,7 @@ function renderSide(){
   const today=state.tasks.filter(t=>t.due_date===t0&&t.status!=='hecha').length;
   $('#n-home').innerHTML=`${SVG(ICON.home)}Inicio`;
   $('#n-cal').innerHTML=`${SVG(ICON.cal)}Calendario`;
-  $('#n-stats').innerHTML=`${SVG(ICON.home)}Productividad`;
+  $('#n-stats').innerHTML=`<svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/><path d="M16 6h4v4"/></svg>Productividad`;
   $('#n-focus').innerHTML=`<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M10 2h4M12 2v3"/></svg>Modo enfoque`;
   $('#n-tasks').innerHTML=`${SVG(ICON.list)}Tareas`;
   const tagnav=$('#tagnav'); if(tagnav) tagnav.innerHTML=Object.keys(TAG).map(k=>{
