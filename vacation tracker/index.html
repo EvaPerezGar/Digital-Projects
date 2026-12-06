@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vacation Balance Tracker</title>
+<link rel="icon" type="image/png" href="assets/arvexa-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<section class="auth-gate" id="authGate" aria-label="Supabase sign in">
+  <form class="auth-card" id="authForm">
+    <img class="auth-logo" src="assets/arvexa-studios.png" alt="ARVEXA Studios">
+    <h1>Welcome to Vacation Tracker</h1>
+    <p>Sign in with your account to view your vacation balance and requests.</p>
+    <label for="authEmail">Email</label>
+    <input id="authEmail" type="email" autocomplete="email" placeholder="you@company.com" required>
+    <label for="authPassword">Password</label>
+    <input id="authPassword" type="password" autocomplete="current-password" minlength="6" required>
+    <div class="auth-actions"><button type="submit" data-auth-mode="login">Sign in</button><button type="button" class="secondary" id="createAccount">Create account</button></div>
+    <button type="button" class="demo-entry" id="exploreDemo">Explore demo · read only</button>
+    <p class="auth-message" id="authMessage" role="status"></p>
+  </form>
+</section>
+<div class="sidebar-wrap"></div>
+<aside class="sidebar">
+  <div class="brand">
+    <img src="assets/arvexa-studios.png" alt="ARVEXA Studios" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <div class="alt">ARVEXA</div>
+  </div>
+  <div class="user-card" id="userBox"></div>
+  <div class="signout-wrap"><button class="signout-btn" type="button" onclick="signOut()">Sign out</button></div>
+  <div class="menu-label">Menu</div>
+  <nav class="nav" id="nav"></nav>
+  <div class="role-box">
+    <div class="menu-label">Role</div>
+    <div class="role-toggle" id="roleBox"></div>
+  </div>
+</aside>
+
+<main class="content"><div class="demo-banner" id="demoBanner" hidden><div><strong>Demo preview · fictional data</strong><p>Read-only mode. Changes are disabled and nothing is saved.</p></div><button type="button" onclick="exitDemo()">Exit demo</button></div><div class="wrap" id="view"></div></main>
+
+<div class="overlay" id="modal">
+  <div class="modal">
+    <h3>Reject Request</h3>
+    <p class="muted" style="margin:0">Are you sure you want to reject this vacation request?</p>
+    <label style="margin-top:14px">Reason (optional)</label>
+    <textarea id="rejectReason" placeholder="Provide a reason for rejection..."></textarea>
+    <div class="actions" style="justify-content:flex-end">
+      <button class="btn btn-outline" data-action="closeModal">Cancel</button>
+      <button class="btn btn-danger" data-action="rejectConfirm">Confirm Rejection</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
