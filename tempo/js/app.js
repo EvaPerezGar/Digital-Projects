@@ -7,6 +7,7 @@ const SVG = (d, extra='') => `<svg viewBox="0 0 24 24" ${extra}>${d}</svg>`;
 const ICON = {
   home:'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
   cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+  chart:'<path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-5 5"/><path d="M19 9h-5V4"/>',
   list:'<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
   plus:'<path d="M12 5v14M5 12h14"/>',
   check:'<path d="M20 6 9 17l-5-5"/>',
@@ -629,7 +630,7 @@ function renderSide(){
   const today=state.tasks.filter(t=>t.due_date===t0&&t.status!=='hecha').length;
   $('#n-home').innerHTML=`${SVG(ICON.home)}Inicio`;
   $('#n-cal').innerHTML=`${SVG(ICON.cal)}Calendario`;
-  $('#n-stats').innerHTML=`<svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-7"/><path d="M16 6h4v4"/></svg>Productividad`;
+  $('#n-stats').innerHTML=`${SVG(ICON.chart)}Productividad`;
   $('#n-focus').innerHTML=`<svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M10 2h4M12 2v3"/></svg>Modo enfoque`;
   $('#n-tasks').innerHTML=`${SVG(ICON.list)}Tareas`;
   const tagnav=$('#tagnav'); if(tagnav) tagnav.innerHTML=Object.keys(TAG).map(k=>{
@@ -1328,3 +1329,4 @@ document.addEventListener('click', async e=>{
   const ok=await askDialog('Cerrar sesión','¿Seguro que quieres cerrar sesión? Tus datos seguirán guardados en tu cuenta.','Cerrar sesión');
   if(ok) signOutTempo();
 }, true);
+
