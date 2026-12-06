@@ -1,8 +1,9 @@
-&#x20;\<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8](https://capsule-render.vercel.app/api?type=rect\&color=0B1220\&height=8)" />
+<div align="center">
 
-\<br/>\<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=8" />
+
+<br/><br/>
 
 # VACATION BALANCE TRACKER
 
@@ -10,19 +11,26 @@
 
 Gestión, seguimiento y administración de vacaciones y permisos laborales.
 
-\<br/>
+<br/>
 
-\<a href="[https://vacation-balance-tracker.vercel.app/](https://vacation-balance-tracker.vercel.app/)"> \<img src="[https://img.shields.io/badge/↗\_ABRIR_VACATION_TRACKER-123B63?style=for-the-badge&labelColor=0B1220](https://img.shields.io/badge/↗_ABRIR_VACATION_TRACKER-123B63?style=for-the-badge\&labelColor=0B1220)" /> \</a>
+<a href="https://vacation-balance-tracker.vercel.app/">
+<img src="https://img.shields.io/badge/↗_ABRIR_VACATION_TRACKER-123B63?style=for-the-badge&labelColor=0B1220" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/HTML5-263B53?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-263B53?style=flat-square\&logo=html5\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/CSS3-263B53?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-263B53?style=flat-square\&logo=css3\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/JavaScript-263B53?style=flat-square&logo=javascript&logoColor=white](https://img.shields.io/badge/JavaScript-263B53?style=flat-square\&logo=javascript\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Supabase-263B53?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-263B53?style=flat-square\&logo=supabase\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/PostgreSQL-263B53?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-263B53?style=flat-square\&logo=postgresql\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Vercel-263B53?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-263B53?style=flat-square\&logo=vercel\&logoColor=white)" />
+<img src="https://img.shields.io/badge/HTML5-263B53?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-263B53?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-263B53?style=flat-square&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-263B53?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-263B53?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-263B53?style=flat-square&logo=vercel&logoColor=white" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=E5E7EB&height=1](https://capsule-render.vercel.app/api?type=rect\&color=E5E7EB\&height=1)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=E5E7EB&height=1" />
 
-\</div>
+</div>
 
 ## 01. DESCRIPCIÓN
 
@@ -30,7 +38,7 @@ Vacation Balance Tracker es una aplicación web diseñada para centralizar la ge
 
 Integra herramientas de consulta de saldos, creación de solicitudes, seguimiento de ausencias y administración de aprobaciones en un mismo entorno. Permite a los empleados consultar sus días disponibles y gestionar sus solicitudes, mientras que los responsables pueden revisar y administrar las ausencias de sus equipos desde una única interfaz.
 
-El proyecto combina desarrollo frontend, gestión de datos mediante Supabase y reglas de negocio para el cálculo de días laborables, validación de solicitudes y control de diferentes categorías de permisos.
+El proyecto combina desarrollo frontend, gestión de datos y reglas de negocio para el cálculo de días laborables, validación de solicitudes y control de diferentes categorías de permisos.
 
 ## 02. FUNCIONALIDADES
 
@@ -59,14 +67,14 @@ El proyecto combina desarrollo frontend, gestión de datos mediante Supabase y r
 
 La aplicación contempla seis categorías principales:
 
-| CATEGORÍA        | APLICACIÓN                              |
-| :--------------- | :-------------------------------------- |
-| **Holidays**     | Vacaciones anuales                      |
-| **Easter**       | Permisos de Semana Santa                |
-| **Christmas**    | Permisos de Navidad                     |
-| **Other**        | Otros permisos y ausencias justificadas |
-| **Long Weekend** | Puentes y fines de semana largos        |
-| **Birthday**     | Día libre por cumpleaños                |
+| CATEGORÍA | APLICACIÓN |
+| :--- | :--- |
+| **Holidays** | Vacaciones anuales |
+| **Easter** | Permisos de Semana Santa |
+| **Christmas** | Permisos de Navidad |
+| **Other** | Otros permisos y ausencias justificadas |
+| **Long Weekend** | Puentes y fines de semana largos |
+| **Birthday** | Día libre por cumpleaños |
 
 La categoría de otros permisos contempla diferentes supuestos, como matrimonio, mudanza, fallecimiento de familiares, deberes públicos, exámenes oficiales y consultas médicas, entre otros.
 
@@ -112,18 +120,16 @@ La categoría de otros permisos contempla diferentes supuestos, como matrimonio,
 
 ## 03. TECNOLOGÍAS
 
-| TECNOLOGÍA     | APLICACIÓN                         |
-| :------------- | :--------------------------------- |
-| **HTML5**      | Estructura de la interfaz          |
-| **CSS3**       | Diseño y presentación visual       |
+| TECNOLOGÍA | APLICACIÓN |
+| :--- | :--- |
+| **HTML5** | Estructura de la interfaz |
+| **CSS3** | Diseño y presentación visual |
 | **JavaScript** | Lógica de negocio e interactividad |
-| **Supabase**   | Conexión y gestión de datos        |
-| **PostgreSQL** | Persistencia de información        |
-| **REST API**   | Comunicación con la base de datos  |
-| **GitHub**     | Control de versiones               |
-| **Vercel**     | Despliegue y alojamiento           |
-
-La comunicación con Supabase se realiza mediante peticiones HTTP a su API REST, sin utilizar el SDK `supabase-js`.
+| **Supabase** | Gestión de datos |
+| **PostgreSQL** | Persistencia de información |
+| **REST API** | Comunicación con los datos |
+| **GitHub** | Control de versiones |
+| **Vercel** | Despliegue y alojamiento |
 
 ## 04. ARQUITECTURA DEL PROYECTO
 
@@ -157,12 +163,12 @@ La información se organiza en diferentes entidades relacionadas con los emplead
 
 ### Estructura de datos
 
-| TABLA               | FUNCIÓN                                             |
-| :------------------ | :-------------------------------------------------- |
-| `employees`         | Información personal y profesional de los empleados |
-| `employee_balances` | Días asignados por empleado y categoría             |
-| `leave_requests`    | Registro de solicitudes de vacaciones y permisos    |
-| `company_holidays`  | Festivos corporativos asociados a cada oficina      |
+| TABLA | FUNCIÓN |
+| :--- | :--- |
+| `employees` | Información personal y profesional de los empleados |
+| `employee_balances` | Días asignados por empleado y categoría |
+| `leave_requests` | Registro de solicitudes de vacaciones y permisos |
+| `company_holidays` | Festivos corporativos asociados a cada oficina |
 
 ### Gestión de solicitudes
 
@@ -177,76 +183,60 @@ Cada solicitud contempla información relacionada con:
 - Descripción y motivo de rechazo.
 - Información asociada al proceso de aprobación.
 
-### Integración con Supabase
+### Integración de datos
 
-La aplicación utiliza la API REST de Supabase para consultar y actualizar los registros de la base de datos.
+La aplicación utiliza la API REST para consultar y actualizar la información necesaria para su funcionamiento.
 
-Las operaciones principales incluyen:
+Entre las principales operaciones se encuentran:
 
 - Consulta de empleados y sus datos asociados.
 - Recuperación de los saldos de vacaciones.
 - Consulta de solicitudes y sus estados.
 - Recuperación de festivos corporativos.
 - Inserción y actualización de solicitudes.
-- Sincronización de los cambios realizados por los responsables.
+- Actualización de los cambios realizados por los responsables.
 
 La aplicación también dispone de datos ficticios de demostración para permitir visualizar sus funcionalidades cuando no se encuentra disponible la conexión remota.
 
 ## 06. INSTALACIÓN Y EJECUCIÓN
 
-Vacation Balance Tracker funciona como una aplicación web y no requiere un proceso de compilación ni instalación de dependencias.
+Vacation Balance Tracker es una aplicación web accesible desde el navegador.
 
-### Ejecución local
+No requiere instalación por parte del usuario ni la descarga de programas adicionales para utilizar sus funcionalidades.
 
-1. Clonar el repositorio.
-2. Abrir el proyecto en Visual Studio Code.
-3. Iniciar un servidor local mediante Live Server.
-4. Acceder a la dirección local proporcionada por el servidor.
+La aplicación está disponible directamente desde su entorno de producción:
 
-### Configuración de Supabase
+<div align="center">
 
-Para utilizar los servicios de almacenamiento remoto es necesario disponer de un proyecto de Supabase y configurar las tablas correspondientes a la estructura de datos de la aplicación.
+<a href="https://vacation-balance-tracker.vercel.app/">
+<img src="https://img.shields.io/badge/ACCEDER_A_LA_APLICACIÓN-123B63?style=for-the-badge&labelColor=0B1220" />
+</a>
 
-La configuración debe incluir las tablas de empleados, saldos, solicitudes y festivos corporativos, junto con los campos y relaciones que utiliza la aplicación.
-
-Si la conexión remota no está disponible, la aplicación puede mostrar los datos ficticios incluidos en el código para facilitar la demostración de la interfaz.
+</div>
 
 ## 07. DESPLIEGUE
 
-La aplicación está desplegada en **Vercel** y conectada al repositorio de GitHub para facilitar la publicación de nuevas versiones.
+La aplicación está desplegada en **Vercel**, plataforma utilizada para su alojamiento y publicación en Internet.
 
-\<div align="center">
+<div align="center">
 
 **ENTORNO DE PRODUCCIÓN**
 
 [vacation-balance-tracker.vercel.app ↗](https://vacation-balance-tracker.vercel.app/)
 
-\</div>
+</div>
 
-El archivo `index.html` actúa como punto de entrada de la aplicación. Las actualizaciones del código en GitHub pueden generar nuevos despliegues automáticamente.
+El archivo `index.html` actúa como punto de entrada de la aplicación. La infraestructura de despliegue permite mantener disponible la versión publicada y actualizarla cuando se realizan cambios en el proyecto.
 
-## 08. EVOLUCIÓN DEL PROYECTO
+## 08. PROPIEDAD INTELECTUAL Y DERECHOS DE USO
 
-Mejoras identificadas para futuras versiones:
+<div align="center">
 
-- Implementación de autenticación individual para empleados y responsables.
-- Incorporación de permisos de acceso diferenciados mediante roles.
-- Desarrollo de un sistema de notificaciones para nuevas solicitudes y cambios de estado.
-- Incorporación de un calendario corporativo con visualización conjunta de ausencias.
-- Implementación de carga y almacenamiento real de documentos justificativos.
-- Ampliación de los filtros de búsqueda y consulta de solicitudes.
-- Incorporación de informes y estadísticas sobre ausencias por departamento y oficina.
-- Mejoras de accesibilidad y navegación mediante teclado.
+<img src="https://img.shields.io/badge/COPYRIGHT-ALL_RIGHTS_RESERVED-123B63?style=for-the-badge" />
 
-## 09. PROPIEDAD INTELECTUAL Y DERECHOS DE USO
+</div>
 
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/COPYRIGHT-ALL_RIGHTS_RESERVED-123B63?style=for-the-badge](https://img.shields.io/badge/COPYRIGHT-ALL_RIGHTS_RESERVED-123B63?style=for-the-badge)" />
-
-\</div>
-
-**© 2026 Eva. Todos los derechos reservados.**
+**© 2026 Eva Pérez García. Todos los derechos reservados.**
 
 Vacation Balance Tracker es un proyecto original desarrollado íntegramente de forma individual por su autora. El diseño, la estructura, la interfaz de usuario, la organización del código, la arquitectura, la lógica de funcionamiento y los elementos originales de la aplicación están protegidos por la normativa de propiedad intelectual aplicable.
 
@@ -266,8 +256,8 @@ Las librerías, herramientas y servicios de terceros utilizados en Vacation Bala
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=123B63&height=5](https://capsule-render.vercel.app/api?type=rect\&color=123B63\&height=5)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=123B63&height=5" />
 
-\</div>
+</div>
