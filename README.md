@@ -70,8 +70,36 @@ Web desarrollada con HTML, CSS y JavaScript, con una estructura modular que sepa
 [Ver código fuente →](./the%20last%20table/)
 
 ---
+### 03. Vacation Balance Tracker - Gestión de Vacaciones
 
-### 03. Lumen - Creador de dashboards con IA
+<sub>DESARROLLO WEB · JAVASCRIPT · SUPABASE · GESTIÓN DE EMPLEADOS · UX/UI</sub>
+
+Aplicación web diseñada para facilitar la gestión y el seguimiento de las vacaciones y permisos de los empleados dentro de una organización. Centraliza el control de los días disponibles, las solicitudes de ausencia y la administración de los perfiles de usuario en una única plataforma.
+
+**Funcionalidades principales**
+
+- Consulta del saldo disponible de vacaciones y permisos.
+- Gestión de diferentes categorías de ausencias: vacaciones, Semana Santa, Navidad, otros permisos, puentes y cumpleaños.
+- Creación y envío de solicitudes de vacaciones.
+- Selección de fechas de inicio y finalización y cálculo de días laborables.
+- Seguimiento del estado de las solicitudes.
+- Gestión del perfil personal del empleado.
+- Diferenciación de roles entre empleados y responsables (Employee / Manager).
+- Interfaz de autenticación con registro e inicio de sesión.
+
+**Características técnicas**
+
+Aplicación desarrollada con HTML, CSS y JavaScript, con una estructura modular que separa los estilos y las funcionalidades. Integra Supabase para la gestión de usuarios y datos, proporcionando una experiencia centralizada de administración de vacaciones.
+
+**Habilidades**
+
+<img src="https://img.shields.io/badge/HTML5-263B53?style=flat&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-263B53?style=flat&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-263B53?style=flat&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-263B53?style=flat&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-263B53?style=flat&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/UX%2FUI_Design-263B53?style=flat" />
+
+[Ver código fuente →](./vacation%20tracker/)
+
+---
+
+### 04. Lumen - Creador de dashboards con IA
 
 <div align="center">
 
