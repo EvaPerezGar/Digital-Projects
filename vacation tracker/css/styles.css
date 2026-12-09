@@ -244,48 +244,96 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cobalt);
 }
 
 
-/* Responsive request form and live balance preview */
-.bal-tile{min-width:0;overflow:hidden}
-.bal-tile .lbl{white-space:normal;overflow-wrap:anywhere;line-height:1.25}
-.bal-tile.is-preview{border-color:#b9afe9;background:linear-gradient(145deg,#fbfaff,#f1edff)}
-.bal-tile.is-negative{border-color:#efb2b2;background:linear-gradient(145deg,#fffafa,#fff0f0)}
-.bal-tile .preview-diff{font-size:11px;line-height:1.3;color:var(--muted);margin-top:5px}
-.bal-tile.is-negative .num{color:var(--danger)}
-.line{min-width:0}
-.line-grid{min-width:0}
-.line-grid>div{min-width:0}
-.line-grid input,.line-grid select,.line-grid textarea{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
-.days-box{min-width:0;box-sizing:border-box}
-.summary-box{min-width:0;overflow:hidden}
-.sum-cell{min-width:0}
-.sum-cell .small{overflow-wrap:anywhere}
 
-@media (max-width:768px){
-  #view .card{padding:20px 16px}
-  #view .line{padding:14px;margin-bottom:12px}
-  #view .line-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 12px;align-items:end}
-  #view .line-grid>div:nth-child(1),
-  #view .line-grid>div:nth-child(2),
-  #view .line-grid>div:nth-child(5),
-  #view .line-grid>div:nth-child(6){grid-column:1/-1}
-  #view .line-grid label{display:block;margin-bottom:7px}
+
+/* Mobile layout: balance cards and request form */
+@media (max-width: 768px) {
+  #view, #view * { box-sizing: border-box; }
+
+  /* Keep the balance cards readable: two columns, three rows. */
+  #view #balStrip,
+  #view .g-6#balStrip {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    width: 100%;
+  }
+  #view .bal-tile {
+    min-width: 0;
+    min-height: 112px;
+    padding: 14px 12px;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  #view .bal-tile .lbl {
+    display: block;
+    width: 100%;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: normal;
+    word-break: normal;
+    font-size: 13px;
+    line-height: 1.3;
+  }
+  #view .bal-tile .num { font-size: 25px; line-height: 1.15; }
+  #view .bal-tile .preview-diff { font-size: 11px; text-align: center; }
+
+  #view .card { min-width: 0; padding: 20px 16px; }
+  #view .line { min-width: 0; padding: 14px; }
+  #view .line-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 14px 10px;
+    align-items: end;
+    width: 100%;
+    min-width: 0;
+  }
+  #view .line-grid > div { min-width: 0; width: 100%; }
+  #view .line-grid > div:nth-child(1),
+  #view .line-grid > div:nth-child(2),
+  #view .line-grid > div:nth-child(5),
+  #view .line-grid > div:nth-child(6) { grid-column: 1 / -1; }
+  #view .line-grid label { display: block; margin-bottom: 7px; }
   #view .line-grid input,
-  #view .line-grid select{height:48px;font-size:16px;padding:0 12px}
-  #view .line-grid .days-box{height:46px}
-  #view .line-grid>div:nth-child(6){display:flex;justify-content:flex-end}
-  #view .line-grid>div:nth-child(6) button{width:44px;height:44px}
-  #view .actions{display:grid;grid-template-columns:1fr;gap:10px}
-  #view .actions .btn{width:100%;min-height:48px}
-  #view .sum-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-  #view .sum-cell{padding:10px;grid-template-columns:30px minmax(0,1fr);column-gap:8px}
-  #view .sum-ico{width:30px;height:30px}
-  #view .bal-tile{padding:14px 10px;min-height:130px}
-  #view .bal-tile .lbl{font-size:13px}
+  #view .line-grid select,
+  #view .line-grid textarea {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 48px;
+    padding: 0 12px;
+    font-size: 16px;
+    box-sizing: border-box !important;
+    position: relative;
+    z-index: 1;
+    pointer-events: auto;
+  }
+  #view .line-grid input[type="date"] {
+    -webkit-appearance: none;
+    appearance: none;
+    min-height: 48px;
+  }
+  #view .line-grid .days-box { height: 46px; min-width: 0; }
+  #view .line-grid > div:nth-child(6) { display: flex; justify-content: flex-end; }
+  #view .line-grid > div:nth-child(6) button { width: 44px; height: 44px; }
+  #view .line-sub { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  #view .actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  #view .actions .btn { width: 100%; min-height: 48px; }
+  #view .sum-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  #view .sum-cell { min-width: 0; padding: 10px; grid-template-columns: 30px minmax(0, 1fr); column-gap: 8px; }
+  #view .sum-ico { width: 30px; height: 30px; }
 }
-@media (max-width:380px){
-  #view .card{padding:16px 12px}
-  #view .line{padding:11px}
-  #view .line-grid{gap:12px 8px}
-  #view .sum-grid{grid-template-columns:1fr 1fr}
-  #view .sum-cell{padding:8px}
+
+@media (max-width: 380px) {
+  #view .card { padding: 16px 12px; }
+  #view .line { padding: 11px; }
+  #view .line-grid { column-gap: 8px; }
+  #view #balStrip { gap: 9px !important; }
+  #view .bal-tile { padding: 12px 8px; }
 }
