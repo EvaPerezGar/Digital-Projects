@@ -306,8 +306,9 @@ function render(){
   ({home:renderHome, requests:renderRequests, approvals:renderApprovals, profile:renderProfile}[state.page]||renderHome)(v);
   if(state.page==='requests') renderLines();
   if(state.demoMode){
-    document.querySelectorAll('#view input,#view select,#view textarea').forEach(el=>{el.disabled=true;});
-    document.querySelectorAll('#view [data-action="addLine"],#view [data-action="removeLine"],#view [data-action="submit"],#view [data-action="cancel"],#view [data-action="approve"],#view [data-action="rejectOpen"],#view [data-action="rejectConfirm"]').forEach(el=>{el.disabled=true;});
+    // Demo mode allows interactive previews but never submits or persists requests.
+    const submit=document.getElementById('submitBtn');
+    if(submit){ submit.disabled=true; submit.title='Preview mode: requests cannot be submitted'; }
   }
 }
 
@@ -395,12 +396,7 @@ function renderRequests(v){
         </div>
       </div>` : renderMyRequests(mine)}`;
   if(t==='new'){
-    document.getElementById('balStrip').innerHTML = allBalances().map(b=>`
-      <div class="bal-tile">
-        <div class="ico">${svg(b.type.icon,17)}</div>
-        <div class="lbl">${b.type.label}</div>
-        <div class="num">${b.available}</div>
-      </div>`).join('');
+    renderBalancePreview();
   }
 }
 
@@ -467,9 +463,26 @@ function renderLines(){
   const total=state.lines.reduce((s,l)=>s+workingDays(l.start,l.end),0);
   document.getElementById('totalBadge').innerHTML = total>0 ? `<span class="total-badge">Total: ${total} days</span>` : '';
   renderSummary();
+  renderBalancePreview();
   updateSubmit();
 }
 
+function renderBalancePreview(){
+  const box=document.getElementById('balStrip');
+  if(!box) return;
+  const req=requestedByType();
+  box.innerHTML=allBalances().map(b=>{
+    const requested=req[b.type.key]||0;
+    const projected=b.available-requested;
+    const changed=requested>0;
+    return `<div class="bal-tile ${changed?'is-preview':''} ${projected<0?'is-negative':''}">
+      <div class="ico">${svg(b.type.icon,17)}</div>
+      <div class="lbl">${b.type.label}</div>
+      <div class="num">${projected}</div>
+      ${changed?`<div class="preview-diff">−${requested} ${requested===1?'day':'days'} preview</div>`:''}
+    </div>`;
+  }).join('');
+}
 function requestedByType(){
   const m={};
   state.lines.forEach(l=>{ if(l.type) m[l.type]=(m[l.type]||0)+workingDays(l.start,l.end); });
@@ -510,9 +523,10 @@ function validateLines(){
   if(state.lines.some(l=>workingDays(l.start,l.end)===0)) return 'Selected dates contain no working days';
   return null;
 }
-function updateSubmit(){ const b=document.getElementById('submitBtn'); if(b) b.disabled = validateLines()!==null; }
+function updateSubmit(){ const b=document.getElementById('submitBtn'); if(b){ b.disabled = state.demoMode || validateLines()!==null; if(state.demoMode) b.title='Preview mode: requests cannot be submitted'; } }
 
 async function submitRequest(){
+  if(state.demoMode){ toast('Preview mode: requests can be tested but not submitted.'); return; }
   const err=validateLines();
   if(err){ toast(err,true); return; }
   const sent=isoOf(new Date());
