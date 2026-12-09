@@ -673,7 +673,7 @@ function renderProfile(v){
 
 document.addEventListener('click', e=>{
   const el=e.target.closest('[data-action]'); if(!el) return;
-  if(state.demoMode&&['addLine','removeLine','submit','cancel','approve','rejectOpen','rejectConfirm'].includes(el.dataset.action)) return;
+  if(state.demoMode&&['submit','cancel','approve','rejectOpen','rejectConfirm'].includes(el.dataset.action)) return;
   switch(el.dataset.action){
     case 'nav': state.page=el.dataset.page; render(); window.scrollTo(0,0); break;
     case 'role': state.role=el.dataset.role; if(state.role==='employee'&&state.page==='approvals') state.page='home'; render(); break;
