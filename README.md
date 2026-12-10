@@ -40,7 +40,7 @@ Los datos se cifran en el navegador antes de enviarse a Supabase, utilizando Web
 [Ver código fuente →](tempo)
 
 ---
-### 02. The Last Table - 
+### 02. The Last Table - Marca de Experiencias Gastronómicas
 
 <sub>BRANDING · ESTRATEGIA DE MARCA · DISEÑO WEB · HTML · CSS · JAVASCRIPT · VERCEL</sub>
 
@@ -94,6 +94,8 @@ Aplicación desarrollada con HTML, CSS y JavaScript, con una estructura modular 
 **Habilidades**
 
 <img src="https://img.shields.io/badge/HTML5-263B53?style=flat&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-263B53?style=flat&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-263B53?style=flat&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-263B53?style=flat&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-263B53?style=flat&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/UX%2FUI_Design-263B53?style=flat" />
+
+[Ver página web →](https://vacation-balance-tracker.vercel.app/)
 
 [Ver código fuente →](./vacation%20tracker/)
 
